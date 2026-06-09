@@ -128,7 +128,7 @@ score 60–100 → RISCO_ALTO  → LED Vermelho + Buzzer
 4. Adicione as bibliotecas de `libraries.txt`
 5. Clique em **▶ Start Simulation**
 
-> 🔗 **Link do Wokwi:** _(adicionar após publicar)_
+> 🔗 **Link do Wokwi:** (https://wokwi.com/projects/465285178569468929)
 
 ### Como testar os alertas
 
